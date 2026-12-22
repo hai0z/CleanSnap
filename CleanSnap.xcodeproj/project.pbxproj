@@ -1,0 +1,316 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* CleanSnapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* CleanSnapApp.swift */; };
+		A10000020000000000000001 /* CleanupModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000020000000000000001 /* CleanupModels.swift */; };
+		A10000030000000000000001 /* StorageInfoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000030000000000000001 /* StorageInfoService.swift */; };
+		A10000040000000000000001 /* PhotoScannerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000040000000000000001 /* PhotoScannerService.swift */; };
+		A10000050000000000000001 /* CleanerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000050000000000000001 /* CleanerViewModel.swift */; };
+		A10000060000000000000001 /* AssetThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000060000000000000001 /* AssetThumbnailView.swift */; };
+		A10000070000000000000001 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000070000000000000001 /* DashboardView.swift */; };
+		A10000080000000000000001 /* DuplicatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000080000000000000001 /* DuplicatesView.swift */; };
+		A10000090000000000000001 /* ScreenshotsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000090000000000000001 /* ScreenshotsView.swift */; };
+		A10000100000000000000001 /* LargeVideosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000100000000000000001 /* LargeVideosView.swift */; };
+		A10000110000000000000001 /* SmartCleanSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000110000000000000001 /* SmartCleanSheet.swift */; };
+		A10000120000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000120000000000000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* CleanSnap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CleanSnap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000010000000000000001 /* CleanSnapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanSnapApp.swift; sourceTree = "<group>"; };
+		B10000020000000000000001 /* CleanupModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanupModels.swift; sourceTree = "<group>"; };
+		B10000030000000000000001 /* StorageInfoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageInfoService.swift; sourceTree = "<group>"; };
+		B10000040000000000000001 /* PhotoScannerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoScannerService.swift; sourceTree = "<group>"; };
+		B10000050000000000000001 /* CleanerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanerViewModel.swift; sourceTree = "<group>"; };
+		B10000060000000000000001 /* AssetThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetThumbnailView.swift; sourceTree = "<group>"; };
+		B10000070000000000000001 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B10000080000000000000001 /* DuplicatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuplicatesView.swift; sourceTree = "<group>"; };
+		B10000090000000000000001 /* ScreenshotsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotsView.swift; sourceTree = "<group>"; };
+		B10000100000000000000001 /* LargeVideosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeVideosView.swift; sourceTree = "<group>"; };
+		B10000110000000000000001 /* SmartCleanSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartCleanSheet.swift; sourceTree = "<group>"; };
+		B10000120000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000130000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000010000000000000001 /* CleanSnap */,
+				D10000080000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000010000000000000001 /* CleanSnap */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000001 /* CleanSnapApp.swift */,
+				D10000020000000000000001 /* Models */,
+				D10000030000000000000001 /* Services */,
+				D10000040000000000000001 /* ViewModels */,
+				D10000050000000000000001 /* Views */,
+				D10000070000000000000001 /* Resources */,
+			);
+			path = CleanSnap;
+			sourceTree = "<group>";
+		};
+		D10000020000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000020000000000000001 /* CleanupModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D10000030000000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10000030000000000000001 /* StorageInfoService.swift */,
+				B10000040000000000000001 /* PhotoScannerService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D10000040000000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B10000050000000000000001 /* CleanerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D10000050000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D10000060000000000000001 /* Components */,
+				B10000070000000000000001 /* DashboardView.swift */,
+				B10000080000000000000001 /* DuplicatesView.swift */,
+				B10000090000000000000001 /* ScreenshotsView.swift */,
+				B10000100000000000000001 /* LargeVideosView.swift */,
+				B10000110000000000000001 /* SmartCleanSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D10000060000000000000001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B10000060000000000000001 /* AssetThumbnailView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		D10000070000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B10000120000000000000001 /* Assets.xcassets */,
+				B10000130000000000000001 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D10000080000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* CleanSnap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000010000000000000001 /* CleanSnap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000020000000000000001 /* Build configuration list for PBXNativeTarget "CleanSnap" */;
+			buildPhases = (
+				C10000020000000000000001 /* Sources */,
+				C10000010000000000000001 /* Frameworks */,
+				C10000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CleanSnap;
+			productName = CleanSnap;
+			productReference = B10000000000000000000001 /* CleanSnap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = F10000010000000000000001 /* Build configuration list for PBXProject "CleanSnap" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = D10000000000000000000001;
+			productRefGroup = D10000080000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000010000000000000001 /* CleanSnap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C10000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000120000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C10000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* CleanSnapApp.swift in Sources */,
+				A10000020000000000000001 /* CleanupModels.swift in Sources */,
+				A10000030000000000000001 /* StorageInfoService.swift in Sources */,
+				A10000040000000000000001 /* PhotoScannerService.swift in Sources */,
+				A10000050000000000000001 /* CleanerViewModel.swift in Sources */,
+				A10000060000000000000001 /* AssetThumbnailView.swift in Sources */,
+				A10000070000000000000001 /* DashboardView.swift in Sources */,
+				A10000080000000000000001 /* DuplicatesView.swift in Sources */,
+				A10000090000000000000001 /* ScreenshotsView.swift in Sources */,
+				A10000100000000000000001 /* LargeVideosView.swift in Sources */,
+				A10000110000000000000001 /* SmartCleanSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F20000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F20000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F20000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CleanSnap/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cleansnap.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F20000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CleanSnap/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cleansnap.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000010000000000000001 /* Build configuration list for PBXProject "CleanSnap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20000010000000000000001 /* Debug */,
+				F20000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000020000000000000001 /* Build configuration list for PBXNativeTarget "CleanSnap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20000030000000000000001 /* Debug */,
+				F20000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E10000000000000000000001 /* Project object */;
+}
